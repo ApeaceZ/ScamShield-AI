@@ -1,0 +1,29 @@
+name: scam_call_detector
+description: Scam and spam voice call detection prototype
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  record: ^5.0.4
+  path_provider: ^2.0.15
+  http: ^0.13.6
+  flutter_webrtc: ^0.9.48+hotfix.1
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+flutter_webrtc: ^0.11.7
